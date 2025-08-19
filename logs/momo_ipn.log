@@ -1,0 +1,814 @@
+2025-08-15 10:13:14 | RAW: 
+2025-08-15 10:13:56 | RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552456167582","requestId":"1755245616428","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552456167582","orderType":"momo_wallet","transId":4563717158,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755245635784,"extraData":"","signature":"1c5c195de82ac446250e7458ea3717f3780ebe81bbedc5f2f221e80f04890d2c"}
+2025-08-15 10:13:56 | MySig: 464484cc1dfe8c29b1072c8ee2acee587fdf4ca1f492f721c81aabdd7c784368 | MoMoSig: 1c5c195de82ac446250e7458ea3717f3780ebe81bbedc5f2f221e80f04890d2c
+2025-08-15 10:14:10 | RAW: 
+2025-08-15 10:15:15 | RAW: 
+2025-08-15 10:17:03 | RAW: 
+2025-08-15 10:17:04 | RAW: 
+2025-08-15 10:17:56 | RAW: 
+2025-08-15 10:31:01 | RAW: 
+2025-08-15 10:32:22 | RAW: 
+2025-08-15 10:32:28 | RAW: 
+2025-08-15 10:34:33 | RAW:  | rawHash:  | MySig:  | MoMoSig: 
+2025-08-15 10:36:29 | RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552469725035","requestId":"1755246972642","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552469725035","orderType":"momo_wallet","transId":4563720178,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755246989077,"extraData":"","signature":"5f009f96ecc1ddb6498dd6e2521604ea704da39d38b7cbca17c16a5c960120e4"} | rawHash:  | MySig:  | MoMoSig: 
+2025-08-15 10:36:29 | MySig: ded3597531f78c56954826ac719e2915cd8c1f1fb440425200c070e1ebc832a7 | MoMoSig: 5f009f96ecc1ddb6498dd6e2521604ea704da39d38b7cbca17c16a5c960120e4
+2025-08-15 10:37:58 | RAW:  | rawHash:  | MySig:  | MoMoSig: 
+
+==== 2025-08-15 10:42:12 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:13 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:14 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:20 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => no-cache
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Pragma] => no-cache
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:33 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => no-cache
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Pragma] => no-cache
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:33 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => no-cache
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Pragma] => no-cache
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:44:36 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: ''
+
+==== 2025-08-15 10:45:25 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 461
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: '{"partnerCode":"MOMOBKUN20180529","orderId":"17552475069696","requestId":"1755247506430","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552475069696","orderType":"momo_wallet","transId":4563729795,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755247525210,"extraData":"","signature":"7e1c71d5669139baa93212209b1614af27b2aa9e63fabd0274ee9c918818ba8c"}'
+MySig: 5f833f172a1c1c3eb7d66a257855ea623eab1857e58237e0eea04aa5075a122f | MoMoSig: 7e1c71d5669139baa93212209b1614af27b2aa9e63fabd0274ee9c918818ba8c
+
+==== 2025-08-15 15:52:59 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-15 15:53:46 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 461
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552480111818","requestId":"1755248011529","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552480111818","orderType":"momo_wallet","transId":4563739679,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755248025502,"extraData":"","signature":"3ec3af1c6cee599ffdc90b0f73517042c3c037baf7cb829bece781b68b836427"}
+MoMoSig: 3ec3af1c6cee599ffdc90b0f73517042c3c037baf7cb829bece781b68b836427 | MySig: e595a8a3901d4ca52466171b00d80789978f88115cb36941a293d95b608a989e
+
+==== 2025-08-15 15:53:53 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-15 15:54:22 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-15 15:57:45 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 461
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552482259962","requestId":"1755248225736","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552482259962","orderType":"momo_wallet","transId":4563749673,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755248264386,"extraData":"","signature":"8214a5f92c1183c5d0f94b074f8be0d633d5b3775ef026ddc2bd8f60c77821e8"}
+MoMoSig: 8214a5f92c1183c5d0f94b074f8be0d633d5b3775ef026ddc2bd8f60c77821e8 | MySig: a6fe9fe74a9eac2fe3bff69bac9e3b8abe1d4e37412abe8cb31a6fddb99ee593
+
+==== 2025-08-15 16:02:12 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 461
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552484913587","requestId":"1755248491191","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552484913587","orderType":"momo_wallet","transId":4563739844,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755248530409,"extraData":"","signature":"a7bdaa70132144129363da21bbd09c9bdb9d3c709742ff607bf328326918b39c"}
+MoMoSig: a7bdaa70132144129363da21bbd09c9bdb9d3c709742ff607bf328326918b39c | MySig: a7bdaa70132144129363da21bbd09c9bdb9d3c709742ff607bf328326918b39c
+
+==== 2025-08-15 16:14:27 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 461
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552492542539","requestId":"1755249254574","amount":3000000,"orderInfo":"Thanh toán đơn hàng #17552492542539","orderType":"momo_wallet","transId":4563730430,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755249267070,"extraData":"","signature":"5f4c28d545c1acc21a1930a6a3cc82181da8576a891fd5a7309897729c0c7ac6"}
+MoMoSig: 5f4c28d545c1acc21a1930a6a3cc82181da8576a891fd5a7309897729c0c7ac6 | MySig: 5f4c28d545c1acc21a1930a6a3cc82181da8576a891fd5a7309897729c0c7ac6
+
+==== 2025-08-15 16:26:52 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 459
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552499889313","requestId":"1755249988387","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552499889313","orderType":"momo_wallet","transId":4563730699,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755250002205,"extraData":"","signature":"fb8a5bd8d9d2abc304c99a40067cb11b40026878387bd6d76c4b00b66ea83bf7"}
+MoMoSig: fb8a5bd8d9d2abc304c99a40067cb11b40026878387bd6d76c4b00b66ea83bf7 | MySig: fb8a5bd8d9d2abc304c99a40067cb11b40026878387bd6d76c4b00b66ea83bf7
+
+==== 2025-08-15 16:29:35 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 459
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552501649854","requestId":"1755250164632","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552501649854","orderType":"momo_wallet","transId":4563750351,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755250174466,"extraData":"","signature":"69bb84f0b62ed422efe956d7ad7b9a0862e4bc0387d49bda070e10337c340297"}
+MoMoSig: 69bb84f0b62ed422efe956d7ad7b9a0862e4bc0387d49bda070e10337c340297 | MySig: 69bb84f0b62ed422efe956d7ad7b9a0862e4bc0387d49bda070e10337c340297
+
+==== 2025-08-15 16:54:16 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 459
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552516392056","requestId":"1755251639891","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552516392056","orderType":"momo_wallet","transId":4563721834,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755251655286,"extraData":"","signature":"091ae094318057e45d85764f2884ba78671362cd76dfe0529820884495eed03d"}
+MoMoSig: 091ae094318057e45d85764f2884ba78671362cd76dfe0529820884495eed03d | MySig: 091ae094318057e45d85764f2884ba78671362cd76dfe0529820884495eed03d
+
+==== 2025-08-15 17:06:48 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 459
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552523844604","requestId":"1755252384645","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552523844604","orderType":"momo_wallet","transId":4563741124,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755252407256,"extraData":"","signature":"bd1d63715dc789f5d3dae4dfd26bfde54e53b2dc113aec09cb691ab090c3deaa"}
+MoMoSig: bd1d63715dc789f5d3dae4dfd26bfde54e53b2dc113aec09cb691ab090c3deaa | MySig: bd1d63715dc789f5d3dae4dfd26bfde54e53b2dc113aec09cb691ab090c3deaa
+
+==== 2025-08-15 17:09:31 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 459
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552525402459","requestId":"1755252541273","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552525402459","orderType":"momo_wallet","transId":4563741171,"resultCode":99,"message":"Lỗi không xác định. Vui lòng liên hệ MoMo để biết thêm chi tiết.","payType":"aio_qr","responseTime":1755252570991,"extraData":"","signature":"f95964cb67bbacc4d7057a104ac539a173560cf29a20a13afc7aa55725e35803"}
+MoMoSig: f95964cb67bbacc4d7057a104ac539a173560cf29a20a13afc7aa55725e35803 | MySig: f95964cb67bbacc4d7057a104ac539a173560cf29a20a13afc7aa55725e35803
+
+==== 2025-08-15 17:15:48 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cookie] => abuse_interstitial=77837afda424.ngrok-free.app; PHPSESSID=qgpts0rsip663vtj0a5ell4avd; cart=%7B%224%22%3A%7B%22user_id%22%3A1%2C%22product_id%22%3A%224%22%2C%22quantity%22%3A1%7D%7D
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not)A;Brand";v="8", "Chromium";v="138", "Google Chrome";v="138"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => none
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-15 17:42:53 ====
+HEADERS: Array
+(
+    [Host] => 77837afda424.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 385
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 77837afda424.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17552544868899","requestId":"1755254486547","amount":30000,"orderInfo":"Thanh toán đơn hàng #17552544868899","orderType":"momo_wallet","transId":4563618850,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755254572990,"extraData":"","signature":"76f6346d227e5261566156877f71e5de706bc8a1079cd4045f940889abed0a56"}
+MoMoSig: 76f6346d227e5261566156877f71e5de706bc8a1079cd4045f940889abed0a56 | MySig: 76f6346d227e5261566156877f71e5de706bc8a1079cd4045f940889abed0a56
+
+==== 2025-08-17 18:25:55 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 425
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554299079600","requestId":"1755429907303","amount":15445,"orderInfo":"Thanh toán đơn hàng #17554299079600","orderType":"momo_wallet","transId":1755429956705,"resultCode":1006,"message":"Giao dịch bị từ chối bởi người dùng.","payType":"","responseTime":1755429956705,"extraData":"","signature":"aca9c5b8b3df0fe62f9327335cfdacb3a5ad99bcb03defbbb397a71e32b992b9"}
+MoMoSig: aca9c5b8b3df0fe62f9327335cfdacb3a5ad99bcb03defbbb397a71e32b992b9 | MySig: aca9c5b8b3df0fe62f9327335cfdacb3a5ad99bcb03defbbb397a71e32b992b9
+
+==== 2025-08-17 18:29:23 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 386
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554301275333","requestId":"1755430127298","amount":104557,"orderInfo":"Thanh toán đơn hàng #17554301275333","orderType":"momo_wallet","transId":4563903321,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755430165671,"extraData":"","signature":"98fbf94e4391c9728f278a56dec6775be1666a8b1a5136292f953a61a6d50bda"}
+MoMoSig: 98fbf94e4391c9728f278a56dec6775be1666a8b1a5136292f953a61a6d50bda | MySig: 98fbf94e4391c9728f278a56dec6775be1666a8b1a5136292f953a61a6d50bda
+
+==== 2025-08-17 18:30:43 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:22 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:23 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:23 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:23 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:23 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+    [Accept] => text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+    [Accept-Encoding] => gzip, deflate, br, zstd
+    [Accept-Language] => vi
+    [Cache-Control] => max-age=0
+    [Cookie] => abuse_interstitial=2c01bc62a470.ngrok-free.app
+    [Priority] => u=0, i
+    [Sec-Ch-Ua] => "Not;A=Brand";v="99", "Google Chrome";v="139", "Chromium";v="139"
+    [Sec-Ch-Ua-Mobile] => ?0
+    [Sec-Ch-Ua-Platform] => "Windows"
+    [Sec-Fetch-Dest] => document
+    [Sec-Fetch-Mode] => navigate
+    [Sec-Fetch-Site] => same-origin
+    [Sec-Fetch-User] => ?1
+    [Upgrade-Insecure-Requests] => 1
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:31:39 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => WhatsApp/2
+    [Accept] => text/html,application/xhtml+xml
+    [Accept-Encoding] => br, gzip, none
+    [Accept-Language] => vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7
+    [Range] => bytes=0-1024000
+    [X-Forwarded-For] => 123.22.195.204
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: 
+
+==== 2025-08-17 18:37:09 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 386
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554305836925","requestId":"1755430583821","amount":104557,"orderInfo":"Thanh toán đơn hàng #17554305836925","orderType":"momo_wallet","transId":4563893853,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755430631450,"extraData":"","signature":"12d6ea1e9d601097e6fd720867d12c1eee0e45333bd9c0bce0525d253be7b5df"}
+MoMoSig: 12d6ea1e9d601097e6fd720867d12c1eee0e45333bd9c0bce0525d253be7b5df | MySig: 12d6ea1e9d601097e6fd720867d12c1eee0e45333bd9c0bce0525d253be7b5df
+
+==== 2025-08-17 18:40:31 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 386
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554308002811","requestId":"1755430800352","amount":104557,"orderInfo":"Thanh toán đơn hàng #17554308002811","orderType":"momo_wallet","transId":4563913507,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755430833930,"extraData":"","signature":"de1b0bd7bbcd645ff08a4a15b3cd6b9c25ae06b679eaf9551b715d6eefd3eeaf"}
+MoMoSig: de1b0bd7bbcd645ff08a4a15b3cd6b9c25ae06b679eaf9551b715d6eefd3eeaf | MySig: de1b0bd7bbcd645ff08a4a15b3cd6b9c25ae06b679eaf9551b715d6eefd3eeaf
+
+==== 2025-08-17 18:43:57 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 386
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554309428441","requestId":"1755430942331","amount":104557,"orderInfo":"Thanh toán đơn hàng #17554309428441","orderType":"momo_wallet","transId":4563903534,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755431039785,"extraData":"","signature":"96996bda4e6511921bf0fa185f633ad505fb417880716a49799e70cfe1a7b763"}
+MoMoSig: 96996bda4e6511921bf0fa185f633ad505fb417880716a49799e70cfe1a7b763 | MySig: 96996bda4e6511921bf0fa185f633ad505fb417880716a49799e70cfe1a7b763
+Update result: true
+
+==== 2025-08-17 18:49:37 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 386
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554313391650","requestId":"1755431339818","amount":104557,"orderInfo":"Thanh toán đơn hàng #17554313391650","orderType":"momo_wallet","transId":4563621847,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755431379818,"extraData":"","signature":"79ecf4c4185522ec76a77d400f77cc93baa6c763d33fc9b0822c84111be9c3c1"}
+MoMoSig: 79ecf4c4185522ec76a77d400f77cc93baa6c763d33fc9b0822c84111be9c3c1 | MySig: 79ecf4c4185522ec76a77d400f77cc93baa6c763d33fc9b0822c84111be9c3c1
+Updating order_code=17554313391650, status=paid, result=true
+
+==== 2025-08-17 18:52:04 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 388
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554314876266","requestId":"1755431487194","amount":36017895,"orderInfo":"Thanh toán đơn hàng #17554314876266","orderType":"momo_wallet","transId":4563884442,"resultCode":0,"message":"Successful.","payType":"napas","responseTime":1755431526487,"extraData":"","signature":"0ffbc21a64974150b418fed2ab103ecacbbb2af0d00aac6f82c823c319fad51d"}
+MoMoSig: 0ffbc21a64974150b418fed2ab103ecacbbb2af0d00aac6f82c823c319fad51d | MySig: 0ffbc21a64974150b418fed2ab103ecacbbb2af0d00aac6f82c823c319fad51d
+Updating order_code=17554314876266, status=paid, result=true
+
+==== 2025-08-17 18:52:28 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 428
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554315418888","requestId":"1755431541363","amount":36017895,"orderInfo":"Thanh toán đơn hàng #17554315418888","orderType":"momo_wallet","transId":1755431550152,"resultCode":1006,"message":"Giao dịch bị từ chối bởi người dùng.","payType":"","responseTime":1755431550153,"extraData":"","signature":"cd6eff1d157e1a4bd5e0b845566d848bb6836809173e9d1d2f40166e2205aeb2"}
+MoMoSig: cd6eff1d157e1a4bd5e0b845566d848bb6836809173e9d1d2f40166e2205aeb2 | MySig: cd6eff1d157e1a4bd5e0b845566d848bb6836809173e9d1d2f40166e2205aeb2
+Updating order_code=17554315418888, status=paid, result=true
+
+==== 2025-08-17 18:54:08 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 428
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554316408260","requestId":"1755431640402","amount":36005445,"orderInfo":"Thanh toán đơn hàng #17554316408260","orderType":"momo_wallet","transId":1755431649294,"resultCode":1006,"message":"Giao dịch bị từ chối bởi người dùng.","payType":"","responseTime":1755431649294,"extraData":"","signature":"62ce274f60cd9ed7e8efa091eac953ace5c0b78a4d1c9d297c9183ede02be316"}
+MoMoSig: 62ce274f60cd9ed7e8efa091eac953ace5c0b78a4d1c9d297c9183ede02be316 | MySig: 62ce274f60cd9ed7e8efa091eac953ace5c0b78a4d1c9d297c9183ede02be316
+Updating order_code=17554316408260, status=paid, result=true
+
+==== 2025-08-17 23:24:42 ====
+HEADERS: Array
+(
+    [Host] => 2c01bc62a470.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 460
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 2c01bc62a470.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17554477998276","requestId":"1755447799957","amount":450000,"orderInfo":"Thanh toán đơn hàng #17554477998276","orderType":"momo_wallet","transId":4563947563,"resultCode":7002,"message":"Transaction is being processed by the provider of the payment instrument selected.","payType":"napas","responseTime":1755447883523,"extraData":"","signature":"1bdfa66cebba057b30bb258e6c0082d29c4073f190bb84206f8785622376a091"}
+MoMoSig: 1bdfa66cebba057b30bb258e6c0082d29c4073f190bb84206f8785622376a091 | MySig: 1bdfa66cebba057b30bb258e6c0082d29c4073f190bb84206f8785622376a091
+Updating order_code=17554477998276, status=paid, result=true
+
+==== 2025-08-18 15:24:04 ====
+HEADERS: Array
+(
+    [Host] => 9d95f1ce0496.ngrok-free.app
+    [User-Agent] => Apache-HttpClient/4.5.13 (Java/15.0.2)
+    [Content-Length] => 426
+    [Accept] => application/json, application/x-www-form-urlencoded
+    [Accept-Encoding] => gzip,deflate
+    [Content-Type] => application/json
+    [X-Forwarded-For] => 118.68.171.198
+    [X-Forwarded-Host] => 9d95f1ce0496.ngrok-free.app
+    [X-Forwarded-Proto] => https
+)
+RAW: {"partnerCode":"MOMOBKUN20180529","orderId":"17555053304072","requestId":"1755505330554","amount":250000,"orderInfo":"Thanh toán đơn hàng #17555053304072","orderType":"momo_wallet","transId":1755505443708,"resultCode":1006,"message":"Giao dịch bị từ chối bởi người dùng.","payType":"","responseTime":1755505443708,"extraData":"","signature":"28c4bfbf65daab49129fdfa36e9e88202c8eb012646d0f57adc8c290a8a92775"}
+MoMoSig: 28c4bfbf65daab49129fdfa36e9e88202c8eb012646d0f57adc8c290a8a92775 | MySig: 28c4bfbf65daab49129fdfa36e9e88202c8eb012646d0f57adc8c290a8a92775
+Updating order_code=17555053304072, status=paid, result=true

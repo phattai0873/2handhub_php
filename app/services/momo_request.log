@@ -1,0 +1,378 @@
+[2025-08-16 01:53:58]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755284038712
+    [amount] => 30000
+    [orderId] => 17552840385056
+    [orderInfo] => Thanh toán đơn hàng #17552840385056
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 80eab8b1fafe7340ccb8f4dbef50bc68626fad4794aa465c21e90f619e763157
+)
+
+[2025-08-16 17:22:04]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755339724262
+    [amount] => 178224
+    [orderId] => 17553397244684
+    [orderInfo] => Thanh toán đơn hàng #17553397244684
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 889e88bd7a0b6b274533ce48c484dd2b764c33ecf861351dac04c0796eb3948a
+)
+
+[2025-08-17 14:13:42]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755414822538
+    [amount] => 89112
+    [orderId] => 17554148226528
+    [orderInfo] => Thanh toán đơn hàng #17554148226528
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 52d8fc0b8093a81c84faf5a9204d967a18610c36456c05d9d4048b8d297340aa
+)
+
+[2025-08-17 16:05:58]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755421558718
+    [amount] => 8871116
+    [orderId] => 17554215584585
+    [orderInfo] => Thanh toán đơn hàng #17554215584585
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => http://localhost/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => c49ebda8332a2b150c22173168f0d84e4df1816ebd0081c0c18bc06688418e99
+)
+
+[2025-08-17 16:07:06]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755421626336
+    [amount] => 8863782
+    [orderId] => 17554216261921
+    [orderInfo] => Thanh toán đơn hàng #17554216261921
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => http://localhost/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 6072179a430fc751f6ab51e6183476ae8bca3d6f27ca282c3c2e9551443fb9be
+)
+
+[2025-08-17 18:19:21]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755429561759
+    [amount] => 89112
+    [orderId] => 17554295619318
+    [orderInfo] => Thanh toán đơn hàng #17554295619318
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://77837afda424.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 68e9fc7be423a9893013194c8d9fdb2ea8c3e10d975cd4d6bbda984881aae377
+)
+
+[2025-08-17 18:25:07]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755429907303
+    [amount] => 15445
+    [orderId] => 17554299079600
+    [orderInfo] => Thanh toán đơn hàng #17554299079600
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => d81a6376d140887f3969b3ffd6071d28851521c0d3f1248c788bed91c4ea5282
+)
+
+[2025-08-17 18:26:22]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755429982675
+    [amount] => 15445
+    [orderId] => 17554299828330
+    [orderInfo] => Thanh toán đơn hàng #17554299828330
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 55106e7d9490beae51a3ea74cfbce97e0c8ce5095264a1e7f4f6a52b131c7ace
+)
+
+[2025-08-17 18:28:47]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755430127298
+    [amount] => 104557
+    [orderId] => 17554301275333
+    [orderInfo] => Thanh toán đơn hàng #17554301275333
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 403bfee3729ba10f126240f488d90844b5883f05eeaba69560cef26f9d68a5b9
+)
+
+[2025-08-17 18:36:23]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755430583821
+    [amount] => 104557
+    [orderId] => 17554305836925
+    [orderInfo] => Thanh toán đơn hàng #17554305836925
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => ad7b572b058be4ccc5a76d24f454084b760ce5a3f968366b2c6ea27fbb70e923
+)
+
+[2025-08-17 18:40:00]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755430800352
+    [amount] => 104557
+    [orderId] => 17554308002811
+    [orderInfo] => Thanh toán đơn hàng #17554308002811
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => f7230ccd6356a40fec4e9beec526bafff596addf8878f2b25a35e609e23024ee
+)
+
+[2025-08-17 18:42:22]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755430942331
+    [amount] => 104557
+    [orderId] => 17554309428441
+    [orderInfo] => Thanh toán đơn hàng #17554309428441
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 10d52570f57c5f7ae7a0247156f4b1102fd67b4f45249b40021577bde25f13e3
+)
+
+[2025-08-17 18:48:59]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755431339818
+    [amount] => 104557
+    [orderId] => 17554313391650
+    [orderInfo] => Thanh toán đơn hàng #17554313391650
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => a7b948444dc54814a8aa66158391a85a25f5cbd1e494d7be039f794c79bf7829
+)
+
+[2025-08-17 18:51:27]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755431487194
+    [amount] => 36017895
+    [orderId] => 17554314876266
+    [orderInfo] => Thanh toán đơn hàng #17554314876266
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 6c65da9793f6b101d253ad1b132d0759c1f5d0328f21d38c94609d0603cfdd20
+)
+
+[2025-08-17 18:52:21]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755431541363
+    [amount] => 36017895
+    [orderId] => 17554315418888
+    [orderInfo] => Thanh toán đơn hàng #17554315418888
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => b2407021a2bd7822a78b43d3178d14665f4461cbbbe00bc85943bc649dfcf9fb
+)
+
+[2025-08-17 18:54:00]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755431640402
+    [amount] => 36005445
+    [orderId] => 17554316408260
+    [orderInfo] => Thanh toán đơn hàng #17554316408260
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => ffffeaf1520a9cd39ed9b5c5079701924c43d14d50fe3b1c6a2a1fce9fe54589
+)
+
+[2025-08-17 23:23:19]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755447799957
+    [amount] => 450000
+    [orderId] => 17554477998276
+    [orderInfo] => Thanh toán đơn hàng #17554477998276
+    [redirectUrl] => http://localhost/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => c571abe24c1aa5eafbef0539ae09f095648d18d56dee0c01d76029c6837dd97b
+)
+
+[2025-08-17 23:47:11]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755449231965
+    [amount] => 450000
+    [orderId] => 17554477998276
+    [orderInfo] => Thanh toán đơn hàng #17554477998276
+    [redirectUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 5e68a64bccf436d0366b95125798b36ac9795f62ea6224192456ec7c1e8c59e1
+)
+
+[2025-08-17 23:47:13]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755449233464
+    [amount] => 450000
+    [orderId] => 17554477998276
+    [orderInfo] => Thanh toán đơn hàng #17554477998276
+    [redirectUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://2c01bc62a470.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 2f447f17ac679362b2d6adeaca403903782faa1eb0c8097e5c6b2249d8f186c3
+)
+
+[2025-08-18 15:22:10]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755505330554
+    [amount] => 250000
+    [orderId] => 17555053304072
+    [orderInfo] => Thanh toán đơn hàng #17555053304072
+    [redirectUrl] => https://9d95f1ce0496.ngrok-free.app/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://9d95f1ce0496.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => bc8b151d4f67ef8cc28892df309edd9fefd94e401d4c85e801508d9effd8842d
+)
+
+[2025-08-19 09:49:30]
+Array
+(
+    [partnerCode] => MOMOBKUN20180529
+    [partnerName] => Test
+    [storeId] => MomoTestStore
+    [requestId] => 1755571770907
+    [amount] => 89112
+    [orderId] => 17555717702629
+    [orderInfo] => Thanh toán đơn hàng #17555717702629
+    [redirectUrl] => https://9d95f1ce0496.ngrok-free.app/2handhub/publics/index.php?folder=user&controller=home&action=index
+    [ipnUrl] => https://9d95f1ce0496.ngrok-free.app/2handhub/publics/payment_ipn.php
+    [lang] => vi
+    [extraData] => 
+    [requestType] => payWithATM
+    [signature] => 5efae5949f98bb09299076f06c9d7c22039f3fe036ee648e64fea1b8d1b5a0de
+)
+

@@ -1,0 +1,122 @@
+h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.btn-add {
+    display: inline-block;
+    background-color: #8FD6AA;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-add:hover {
+    background-color: #7cc598;
+}
+
+.table-container {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+th {
+    background-color: #8FD6AA;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.btn-edit {
+    background-color: #c8b16c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-edit:hover {
+    background-color: #3399ff;
+}
+
+.btn-delete {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-delete:hover {
+    background-color: #ff1a1a;
+}
+ .order-filters {
+        margin-bottom: 15px;
+    }
+    .order-filters a {
+        padding: 8px 12px;
+        background: #f0f0f0;
+        margin-right: 8px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: #333;
+    }
+    .order-filters a:hover {
+        background: #ddd;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    table, th, td {
+        border: 1px solid #ccc;
+    }
+    th, td {
+        padding: 10px;
+        text-align: center;
+    }
+    .btn-action {
+        padding: 5px 10px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: white;
+    }
+    .btn-approve {
+        background-color: orange;
+    }
+    .btn-complete {
+        background-color: green;
+    }
+    .btn-view {
+        background-color: blue;
+    }
+    .order-detail-container {
+    max-width: 700px;      /* Giới hạn chiều rộng */
+    margin: 30px auto;     /* Căn giữa */
+    background: #fff;      /* Nền trắng */
+    padding: 20px 30px;    /* Khoảng cách bên trong */
+    border-radius: 12px;   /* Bo góc */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Đổ bóng nhẹ */
+}

@@ -1,0 +1,218 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: #8FD6AA;
+    color: #fff;
+    /* height: 100vh; */
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 15px 15px 0;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+    padding: 20px;
+    font-size: 1.3rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin: 5px 0;
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 12px 20px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 0 10px;
+    transition: background 0.3s;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Nội dung chính */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.admin-header {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logout-btn {
+    padding: 8px 14px;
+    background: #8FD6AA;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: background 0.3s;
+}
+
+.logout-btn:hover {
+    background: #78c491;
+}
+
+.admin-body {
+    padding: 0;
+}
+
+/* Chart container */
+.chart-container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.admin-header {
+    display: flex;
+    align-items: center; /* Căn giữa theo chiều dọc */
+    gap: 15px; /* Khoảng cách giữa logo và tiêu đề */
+    padding: 10px 20px;
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.admin-header img {
+    height: 60px; /* Giảm kích thước cho gọn */
+}
+
+.admin-header h1 {
+    font-size: 24px;
+    margin: 0;
+    font-weight: 600;
+}
+
+.admin-header .user-info {
+    margin-left: auto; /* Đẩy user-info sang bên phải */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.page-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.btn-add {
+    display: inline-block;
+    background-color: #8FD6AA;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+.btn-add:hover {
+    background-color: #78c093;
+}
+
+.table-container {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.user-table thead {
+    background-color: #8FD6AA;
+    color: white;
+}
+
+.user-table th, .user-table td {
+    padding: 12px;
+    text-align: left;
+}
+
+.user-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.user-table tbody tr:hover {
+    background-color: #eef9f2;
+}
+
+.actions a {
+    padding: 6px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background-color: #e0ab66;
+    color: white;
+}
+.btn-edit:hover {
+    background-color: #399dd6;
+}
+
+.btn-delete {
+    background-color: #f44336;
+    color: white;
+}
+.btn-delete:hover {
+    background-color: #d32f2f;
+}
+.btn-detail{
+    background-color: #4da6ff;
+    color: rgb(58, 150, 212);
+    padding: 5px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+}
+
